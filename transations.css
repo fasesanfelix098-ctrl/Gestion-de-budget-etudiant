@@ -1,0 +1,104 @@
+#transaction-form {
+    background: #FFFFFF;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    max-width: 650px;
+    margin-bottom: 30px;
+}
+
+#transaction-form input,
+#transaction-form select {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #D9E0EA;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    background: #FFFFFF;
+}
+
+#transaction-form input:focus,
+#transaction-form select:focus {
+    border-color: #1D3557;
+    box-shadow: 0 0 0 3px rgba(29,53,87,0.1);
+}
+
+#transaction-form button {
+    width: 100%;
+    margin-top: 12px;
+    background: #101B35;
+    color: white;
+    padding: 14px;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+}
+
+#transaction-form button:hover {
+    background: #1D3557;
+}
+
+/* Liste des transactions */
+
+#liste-transactions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.transaction-item {
+    background: #FFFFFF;
+    border-radius: 10px;
+    padding: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.transaction-item strong {
+    display: block;
+    color: #101B35;
+    margin-bottom: 6px;
+}
+
+.transaction-item small {
+    color: #718096;
+}
+
+.transaction-item span {
+    font-weight: bold;
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.transaction-item button {
+    padding: 8px 12px;
+    margin: 3px;
+    font-size: 12px;
+}
+
+.transaction-item button:last-child {
+    background: #DC4545;
+}
+
+.transaction-item button:last-child:hover {
+    background: #B52E2E;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .transaction-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .transaction-item button {
+        margin-top: 8px;
+    }
+}
