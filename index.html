@@ -1,0 +1,31 @@
+<h1>BUDGET </h1>
+
+<div class="carte">
+    <h3>Solde disponible</h3>
+    <p id="solde">Chargement...</p>
+</div>
+
+<div class="carte">
+    <h3>Total des revenus</h3>
+    <p id="revenus">Chargement...</p>
+</div>
+
+<div class="carte">
+    <h3>Total des dépenses</h3>
+    <p id="depenses">Chargement...</p>
+</div>
+
+<script>
+fetch('api.php')
+.then(response => response.json())
+.then(data => {
+    document.getElementById('solde').textContent =
+        data.solde + ' FCFA';
+
+    document.getElementById('revenus').textContent =
+        data.revenus + ' FCFA';
+
+    document.getElementById('depenses').textContent =
+        data.depenses + ' FCFA';
+});
+</script>
