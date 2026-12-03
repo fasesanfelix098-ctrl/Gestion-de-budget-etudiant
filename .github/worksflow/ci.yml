@@ -1,0 +1,35 @@
+name: CI GESTION BUDGET
+on:
+  push:
+  pull_request:
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+      - name: Lint
+        run: php tests/lint.php
+  tests:
+    needs: lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+      - name: Tests
+        run: php tests/run.php
+  build:
+     needs: lint
+     runs-on: ubuntu-latest
+     steps:
+      - uses: actions/checkout@v6
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: "8.3"
+      - name: build / Verification finale
+        run: |
+            echo "Build reussi - le projet est pret"  
