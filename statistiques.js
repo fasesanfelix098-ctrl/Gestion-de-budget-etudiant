@@ -1,5 +1,5 @@
-function formaterMontant(montant) {
-    return Number(montant).toLocaleString("fr-FR") + " FCFA";
+
+ Number(montant).toLocaleString("fr-FR") + " FCFA";
 }
 
 // Actualiser les statistiques
