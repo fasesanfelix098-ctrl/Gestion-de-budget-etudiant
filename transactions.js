@@ -1,12 +1,12 @@
 const API_URL = "php/sauvegarde.php";
 
-let transactions  [];
+let transactions = [];
 
 // Charger les transactions
 async function chargerTransactions() {
     try {
-        const reponse  await fetch(API_URL);
-        i (!reponse.ok) throw new Error("Erreur de chargement");
+        const reponse = await fetch(API_URL);
+        if (!reponse.ok) throw new Error("Erreur de chargement");
 
         const donnees = await reponse.json();
 
