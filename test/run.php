@@ -13,7 +13,7 @@ function verifier(string $nom, bool $condition): void
 
     $total++;
 
-    if ($condition) {
+    if ($coition) {
         echo "[ OK ] $nom\n";
     } else {
         $echecs++;
